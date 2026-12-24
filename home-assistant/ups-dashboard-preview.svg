@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="850" viewBox="0 0 1160 850" role="img" aria-labelledby="title desc">
+<title id="title">Illustrative Home Assistant UPS dashboard</title>
+<desc id="desc">A fictional UPS dashboard with status, controls, history charts, battery health and power events.</desc>
+<rect x="0" y="0" width="1160" height="850" rx="0" fill="#10161c"/>
+<rect x="0" y="0" width="208" height="850" rx="0" fill="#182129"/>
+<rect x="0" y="0" width="1160" height="62" rx="0" fill="#202a34"/>
+<g transform="translate(20 19) scale(1.0)" fill="none" stroke="#aebdc9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></g>
+<text x="58" y="39" fill="#eef4fa" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="19" font-weight="600" text-anchor="start">Home Assistant</text>
+<text x="232" y="39" fill="#eef4fa" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="start">UPS</text>
+<text x="1136" y="38" fill="#a9b9c8" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end">Illustrative preview</text>
+<path d="M0 62 L1160 62" stroke="#34414d" stroke-width="1" fill="none"/>
+<g transform="translate(23 89) scale(0.9166666666666666)" fill="none" stroke="#a4b3c0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 3l9 8v10h-6v-7H9v7H3z"/></g>
+<text x="58" y="106" fill="#c2cdd6" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Overview</text>
+<rect x="10" y="126" width="188" height="42" rx="22" fill="#263f50"/>
+<g transform="translate(23 135) scale(0.9166666666666666)" fill="none" stroke="#58c4f3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="18" height="12" rx="2"/><path d="M20 10h2v4h-2M6 10v4m4-4v4m4-4v4"/></g>
+<text x="58" y="152" fill="#69cdf7" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="15" font-weight="600" text-anchor="start">UPS</text>
+<g transform="translate(23 181) scale(0.9166666666666666)" fill="none" stroke="#a4b3c0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 5 14h6l-1 8 9-13h-6z"/></g>
+<text x="58" y="198" fill="#c2cdd6" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Energy</text>
+<g transform="translate(23 227) scale(0.9166666666666666)" fill="none" stroke="#a4b3c0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M6 16l5-6 4 3 6-8"/></g>
+<text x="58" y="244" fill="#c2cdd6" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">History</text>
+<g transform="translate(23 273) scale(0.9166666666666666)" fill="none" stroke="#a4b3c0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4M5 5l3 3m8 8 3 3M5 19l3-3m8-8 3-3"/></g>
+<text x="58" y="290" fill="#c2cdd6" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start">Settings</text>
+<path d="M208 62 L208 850" stroke="#34414d" stroke-width="1" fill="none"/>
+<text x="232" y="104" fill="#f2f6fa" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="26" font-weight="600" text-anchor="start">UPS</text>
+<text x="1136" y="102" fill="#a4b3c0" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="end">Fictional readings</text>
+<rect x="232" y="122" width="440" height="330" rx="15" fill="#1c252e" stroke="#35424e"/>
+<text x="250" y="153" fill="#f0f4f8" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start">UPS</text>
+<g transform="translate(251 163) scale(0.7083333333333334)" fill="none" stroke="#55c989" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v6m8-6v6M5 9h14v3a7 7 0 0 1-7 7v3m-7-13"/></g>
+<text x="277" y="177" fill="#d3dce4" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start">Connection</text>
+<text x="651" y="177" fill="#55c989" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="500" text-anchor="end">Connected</text>
+<g transform="translate(251 183) scale(0.7083333333333334)" fill="none" stroke="#55c989" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v1"/></g>
+<text x="277" y="197" fill="#d3dce4" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start">Status</text>
+<text x="651" y="197" fill="#55c989" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="500" text-anchor="end">Online</text>
+<g transform="translate(251 203) scale(0.7083333333333334)" fill="none" stroke="#55c989" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6"/></g>
+<text x="277" y="217" fill="#d3dce4" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start">UPS state code</text>
+<text x="651" y="217" fill="#55c989" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="500" text-anchor="end">Online</text>
+<g transform="translate(251 223) scale(0.7083333333333334)" fill="none" stroke="#8ea2b3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8a8 8 0 0 1 14-2l2 3m0-5v5h-5M19 16a8 8 0 0 1-14 2l-2-3m0 5v-5h5"/></g>
+<text x="277" y="237" fill="#d3dce4" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start">Battery test</text>
+<text x="651" y="237" fill="#8ea2b3" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="500" text-anchor="end">Idle</text>
+<g transform="translate(251 243) scale(0.7083333333333334)" fill="none" stroke="#8ea2b3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 5 14h6l-1 8 9-13h-6z"/></g>
+<text x="277" y="257" fill="#d3dce4" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start">On battery</text>
+<text x="651" y="257" fill="#8ea2b3" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="500" text-anchor="end">Off</text>
+<g transform="translate(251 263) scale(0.7083333333333334)" fill="none" stroke="#55c989" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="18" height="12" rx="2"/><path d="M20 10h2v4h-2M6 10v4m4-4v4m4-4v4"/></g>
+<text x="277" y="277" fill="#d3dce4" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start">Battery</text>
+<text x="651" y="277" fill="#55c989" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="500" text-anchor="end">86%</text>
+<g transform="translate(251 283) scale(0.7083333333333334)" fill="none" stroke="#8ea2b3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 5 14h6l-1 8 9-13h-6z"/></g>
+<text x="277" y="297" fill="#d3dce4" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start">Battery V</text>
+<text x="651" y="297" fill="#8ea2b3" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="500" text-anchor="end">— V</text>
+<g transform="translate(251 303) scale(0.7083333333333334)" fill="none" stroke="#8ea2b3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v6m8-6v6M5 9h14v3a7 7 0 0 1-7 7v3m-7-13"/></g>
+<text x="277" y="317" fill="#d3dce4" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start">Input / output V</text>
+<text x="651" y="317" fill="#8ea2b3" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="500" text-anchor="end">— / — V</text>
+<g transform="translate(251 323) scale(0.7083333333333334)" fill="none" stroke="#58c4f3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M6 16l5-6 4 3 6-8"/></g>
+<text x="277" y="337" fill="#d3dce4" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start">Load</text>
+<text x="651" y="337" fill="#58c4f3" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="500" text-anchor="end">24%</text>
+<rect x="688" y="122" width="448" height="330" rx="15" fill="#1c252e" stroke="#35424e"/>
+<text x="706" y="153" fill="#f0f4f8" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start">Controls</text>
+<g transform="translate(708 179) scale(0.9166666666666666)" fill="none" stroke="#64c7ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8a8 8 0 0 1 14-2l2 3m0-5v5h-5M19 16a8 8 0 0 1-14 2l-2-3m0 5v-5h5"/></g>
+<text x="740" y="195" fill="#dce5ed" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Start quick battery test</text>
+<rect x="1050" y="174" width="66" height="31" rx="16" fill="#284453"/>
+<text x="1083" y="194" fill="#77d1f7" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle">Press</text>
+<path d="M709 220 L1115 220" stroke="#34414d" stroke-width="1" fill="none"/>
+<g transform="translate(708 244) scale(0.9166666666666666)" fill="none" stroke="#64c7ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><rect x="8" y="8" width="8" height="8" rx="1"/></g>
+<text x="740" y="260" fill="#dce5ed" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Stop battery test</text>
+<rect x="1050" y="239" width="66" height="31" rx="16" fill="#284453"/>
+<text x="1083" y="259" fill="#77d1f7" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle">Press</text>
+<path d="M709 285 L1115 285" stroke="#34414d" stroke-width="1" fill="none"/>
+<g transform="translate(708 309) scale(0.9166666666666666)" fill="none" stroke="#64c7ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v6m8-6v6M5 9h14v3a7 7 0 0 1-7 7v3m-7-13"/></g>
+<text x="740" y="325" fill="#dce5ed" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Cancel shutdown</text>
+<rect x="1050" y="304" width="66" height="31" rx="16" fill="#284453"/>
+<text x="1083" y="324" fill="#77d1f7" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle">Press</text>
+<path d="M709 350 L1115 350" stroke="#34414d" stroke-width="1" fill="none"/>
+<g transform="translate(708 374) scale(0.9166666666666666)" fill="none" stroke="#64c7ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l5-4v14l-5-4H3zm12-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></g>
+<text x="740" y="390" fill="#dce5ed" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start">Buzzer enable / disable</text>
+<rect x="1050" y="369" width="66" height="31" rx="16" fill="#284453"/>
+<text x="1083" y="389" fill="#77d1f7" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle">On</text>
+<rect x="232" y="468" width="290" height="180" rx="15" fill="#1c252e" stroke="#35424e"/>
+<text x="250" y="499" fill="#f0f4f8" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start">Charge &amp; load</text>
+<path d="M251 522.0 L503 522.0" stroke="#35424e" stroke-width="1" fill="none"/>
+<path d="M251 554.6666666666666 L503 554.6666666666666" stroke="#35424e" stroke-width="1" fill="none"/>
+<path d="M251 587.3333333333334 L503 587.3333333333334" stroke="#35424e" stroke-width="1" fill="none"/>
+<path d="M251 620.0 L503 620.0" stroke="#35424e" stroke-width="1" fill="none"/>
+<polyline points="251.0,570.0 257.3,578.1 263.6,583.5 269.9,584.9 276.2,583.3 282.5,581.1 288.8,580.3 295.1,581.8 301.4,584.1 307.7,584.8 314.0,581.9 320.3,575.4 326.6,566.9 332.9,559.6 339.2,555.6 345.5,555.5 351.8,557.6 358.1,559.5 364.4,559.4 370.7,557.4 377.0,555.4 383.3,555.8 389.6,560.1 395.9,567.7 402.2,576.1 408.5,582.4 414.8,584.9 421.1,583.9 427.4,581.6 433.7,580.3 440.0,581.2 446.3,583.5 452.6,584.9 458.9,583.1 465.2,577.4 471.5,569.2 477.8,561.3 484.1,556.3 490.4,555.2 496.7,556.9 503.0,559.1" stroke="#54c98a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="251.0,602.6 257.3,601.8 263.6,596.7 269.9,589.2 276.2,582.0 282.5,577.5 288.8,576.2 295.1,576.6 301.4,576.3 307.7,573.8 314.0,569.2 320.3,564.6 326.6,562.7 332.9,565.2 339.2,571.4 345.5,579.1 351.8,585.5 358.1,588.8 364.4,589.2 370.7,588.8 377.0,589.8 383.3,593.3 389.6,598.2 395.9,602.0 402.2,602.4 408.5,598.4 414.8,591.3 421.1,583.8 427.4,578.4 433.7,576.3 440.0,576.5 446.3,576.6 452.6,574.7 458.9,570.5 465.2,565.7 471.5,562.8 477.8,564.1 484.1,569.4 490.4,577.1 496.7,584.1 503.0,588.2" stroke="#56bdf0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="251" y="639" fill="#9aaab8" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="10" font-weight="400" text-anchor="start">Earlier</text>
+<text x="503" y="639" fill="#9aaab8" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="10" font-weight="400" text-anchor="end">Now</text>
+<rect x="539" y="468" width="290" height="180" rx="15" fill="#1c252e" stroke="#35424e"/>
+<text x="557" y="499" fill="#f0f4f8" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start">Battery voltage</text>
+<path d="M558 522.0 L810 522.0" stroke="#35424e" stroke-width="1" fill="none"/>
+<path d="M558 554.6666666666666 L810 554.6666666666666" stroke="#35424e" stroke-width="1" fill="none"/>
+<path d="M558 587.3333333333334 L810 587.3333333333334" stroke="#35424e" stroke-width="1" fill="none"/>
+<path d="M558 620.0 L810 620.0" stroke="#35424e" stroke-width="1" fill="none"/>
+<polyline points="558.0,584.3 564.3,585.9 570.6,584.3 576.9,578.6 583.2,570.5 589.5,562.5 595.8,557.5 602.1,556.2 608.4,557.7 614.7,559.5 621.0,559.6 627.3,557.5 633.6,554.9 639.9,554.3 646.2,557.4 652.5,564.2 658.8,572.7 665.1,579.8 671.4,583.4 677.7,583.5 684.0,581.6 690.3,580.2 696.6,581.0 702.9,583.5 709.2,585.7 715.5,585.1 721.8,580.5 728.1,572.8 734.4,564.5 740.7,558.5 747.0,556.2 753.3,557.2 759.6,559.1 765.9,559.8 772.2,558.2 778.5,555.5 784.8,554.1 791.1,556.1 797.4,562.1 803.7,570.4 810.0,578.1" stroke="#c296f2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="558" y="639" fill="#9aaab8" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="10" font-weight="400" text-anchor="start">Earlier</text>
+<text x="810" y="639" fill="#9aaab8" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="10" font-weight="400" text-anchor="end">Now</text>
+<rect x="846" y="468" width="290" height="180" rx="15" fill="#1c252e" stroke="#35424e"/>
+<text x="864" y="499" fill="#f0f4f8" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start">Input &amp; output</text>
+<path d="M865 522.0 L1117 522.0" stroke="#35424e" stroke-width="1" fill="none"/>
+<path d="M865 554.6666666666666 L1117 554.6666666666666" stroke="#35424e" stroke-width="1" fill="none"/>
+<path d="M865 587.3333333333334 L1117 587.3333333333334" stroke="#35424e" stroke-width="1" fill="none"/>
+<path d="M865 620.0 L1117 620.0" stroke="#35424e" stroke-width="1" fill="none"/>
+<polyline points="865.0,558.2 871.3,559.8 877.6,560.0 883.9,557.9 890.2,554.9 896.5,553.2 902.8,555.0 909.1,560.9 915.4,569.1 921.7,576.9 928.0,581.6 934.3,582.6 940.6,581.3 946.9,580.0 953.2,580.6 959.5,583.2 965.8,586.1 972.1,586.7 978.4,583.3 984.7,576.3 991.0,567.9 997.3,561.0 1003.6,557.7 1009.9,557.8 1016.2,559.4 1022.5,560.1 1028.8,558.7 1035.1,555.7 1041.4,553.3 1047.7,554.1 1054.0,559.0 1060.3,566.8 1066.6,575.0 1072.9,580.7 1079.2,582.7 1085.5,581.7 1091.8,580.2 1098.1,580.2 1104.4,582.4 1110.7,585.4 1117.0,586.9" stroke="#56bdf0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="865.0,580.0 871.3,584.7 877.6,586.3 883.9,586.3 890.2,586.8 896.5,589.6 902.8,594.8 909.1,600.3 915.4,603.4 921.7,602.2 928.0,597.0 934.3,589.8 940.6,583.5 946.9,579.9 953.2,579.1 959.5,579.3 965.8,578.0 972.1,574.2 978.4,568.6 984.7,563.7 991.0,562.0 997.3,564.8 1003.6,571.1 1009.9,578.3 1016.2,583.7 1022.5,586.1 1028.8,586.3 1035.1,586.5 1041.4,588.6 1047.7,593.2 1054.0,598.9 1060.3,602.9 1066.6,603.0 1072.9,598.7 1079.2,591.8 1085.5,584.9 1091.8,580.6 1098.1,579.2 1104.4,579.3 1110.7,578.6 1117.0,575.5" stroke="#54c98a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="865" y="639" fill="#9aaab8" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="10" font-weight="400" text-anchor="start">Earlier</text>
+<text x="1117" y="639" fill="#9aaab8" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="10" font-weight="400" text-anchor="end">Now</text>
+<rect x="232" y="664" width="440" height="158" rx="15" fill="#1c252e" stroke="#35424e"/>
+<text x="250" y="695" fill="#f0f4f8" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start">Battery Health</text>
+<text x="250" y="719" fill="#a4b3c0" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start">Assessment</text>
+<text x="651" y="719" fill="#d7e2ea" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="500" text-anchor="end">No test result yet</text>
+<path d="M250 734 L651 734" stroke="#34414d" stroke-width="1" fill="none"/>
+<text x="250" y="759" fill="#a4b3c0" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start">Review test results and voltage trends here.</text>
+<rect x="688" y="664" width="448" height="158" rx="15" fill="#1c252e" stroke="#35424e"/>
+<text x="706" y="695" fill="#f0f4f8" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start">Power Loss History</text>
+<text x="706" y="719" fill="#a4b3c0" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start">Power events</text>
+<path d="M706 734 L1116 734" stroke="#34414d" stroke-width="1" fill="none"/>
+<text x="706" y="759" fill="#a4b3c0" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start">No recorded events in this example.</text>
+</svg>

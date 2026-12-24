@@ -1,5 +1,11 @@
 # Home Assistant reference
 
+## Dashboard preview
+
+![Illustrative UPS dashboard with fictional readings](ups-dashboard-preview.svg)
+
+This illustration uses fictional readings and generic labels. The actual layout depends on your Home Assistant theme and configuration.
+
 These examples are adapted from the UPS dashboard and battery-test automations. They contain generic entity IDs and require local mapping.
 
 ## Dashboard
