@@ -1,0 +1,121 @@
+# Reference dashboard. Replace every ups_* entity with your own entity ID.
+title: "UPS reference"
+views:
+  -
+    title: "UPS"
+    path: "ups"
+    type: "sections"
+    sections:
+      -
+        type: "grid"
+        cards:
+          -
+            type: "heading"
+            heading: "UPS"
+            heading_style: "title"
+            icon: "mdi:battery-charging"
+          -
+            type: "entities"
+            title: "UPS"
+            show_header_toggle: false
+            entities:
+              -
+                entity: "binary_sensor.ups_connection"
+                name: "Connection"
+                icon: "mdi:lan-connect"
+              -
+                entity: "sensor.ups_status"
+                name: "Status"
+                icon: "mdi:information-outline"
+              -
+                entity: "sensor.ups_state_code"
+                name: "UPS state code"
+                icon: "mdi:code-tags"
+              -
+                entity: "binary_sensor.ups_battery_test"
+                name: "Battery test"
+                icon: "mdi:battery-sync"
+              -
+                entity: "binary_sensor.ups_on_battery"
+                name: "On battery"
+                icon: "mdi:power-plug-battery"
+              -
+                entity: "sensor.ups_battery_charge"
+                name: "Battery"
+                icon: "mdi:battery"
+              -
+                entity: "sensor.ups_battery_voltage"
+                name: "Battery V"
+                icon: "mdi:flash"
+              -
+                entity: "sensor.ups_input_voltage"
+                name: "Input V"
+                icon: "mdi:transmission-tower"
+              -
+                entity: "sensor.ups_output_voltage"
+                name: "Output V"
+                icon: "mdi:power-plug"
+              -
+                entity: "sensor.ups_load"
+                name: "Load"
+                icon: "mdi:gauge"
+              -
+                entity: "switch.ups_buzzer"
+                name: "Buzzer enable/disable"
+                icon: "mdi:volume-high"
+            state_color: true
+          -
+            type: "entities"
+            title: "Controls"
+            show_header_toggle: false
+            entities:
+              -
+                entity: "button.ups_start_quick_test"
+                name: "Start quick battery test"
+                icon: "mdi:battery-sync"
+              -
+                entity: "button.ups_stop_test"
+                name: "Stop battery test"
+                icon: "mdi:stop-circle-outline"
+              -
+                entity: "button.ups_cancel_shutdown"
+                name: "Cancel shutdown / restore output"
+                icon: "mdi:power-plug-off"
+          -
+            type: "history-graph"
+            title: "UPS battery charge and load history"
+            hours_to_show: 168
+            entities:
+              -
+                entity: "sensor.ups_battery_charge"
+                name: "Battery charge"
+              -
+                entity: "sensor.ups_load"
+                name: "Load"
+          -
+            type: "history-graph"
+            title: "UPS battery voltage history"
+            hours_to_show: 168
+            entities:
+              -
+                entity: "sensor.ups_battery_voltage"
+                name: "Battery voltage"
+          -
+            type: "history-graph"
+            title: "UPS input and output voltage history"
+            hours_to_show: 168
+            entities:
+              -
+                entity: "sensor.ups_input_voltage"
+                name: "Input voltage"
+              -
+                entity: "sensor.ups_output_voltage"
+                name: "Output voltage"
+          -
+            type: "markdown"
+            title: "Battery Health"
+            content: "## Battery Health\n\n**Assessment:** {{ state_attr('sensor.ups_battery_health', 'health') or states('sensor.ups_battery_health') }}\n\n{{ state_attr('sensor.ups_battery_health', 'trend_summary') or 'Trend baseline is being collected.' }}\n\nQuick self-tests are screening checks, not a capacity/runtime guarantee. Sample sag is the lowest voltage seen while testing. Endpoint ΔV is only the start-to-finish difference. A sustained trend or UPS-reported failure needs investigation; confirm capacity with a controlled test.\n\n{{ state_attr('sensor.ups_battery_health', 'table') or 'Battery test history is currently unavailable.' }}"
+          -
+            type: "markdown"
+            title: "Power Loss History"
+            content: "## UPS Power Events\n\n**Saved:** {{ state_attr('sensor.ups_power_event_history', 'retained_events') or 0 }} events retained (newest first).\n\n{% set events = state_attr('sensor.ups_power_event_history', 'table') %}\n{% if events %}\n| Started | Restored | Duration | Min battery (% / V) | Peak load | What happened / confirmation |\n|---|---|---:|---:|---:|---|\n{% for event in events %}\n| {{ event['Started'] }} | {{ event['Restored'] }} | {{ event['Duration'] }} | {{ event['Min battery (% / V)'] }} | {{ event['Peak load'] }} | {{ event['What happened / confirmation'] }} |\n{% endfor %}\n{% else %}\nNo power-loss events have been recorded yet.\n{% endif %}\n\nHA records UPS state transitions it observes. If Home Assistant is offline during an outage, the exact start/restore time may be unavailable. A logged shutdown command means it was sent; confirmation is shown only when a sensor reports it."

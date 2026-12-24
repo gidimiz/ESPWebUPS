@@ -25,3 +25,7 @@ Build the PlatformIO environment in the unified project using the board and
 flash configuration documented there. Configure Wi-Fi and MQTT locally.
 See [AI_HOME_ASSISTANT.md](AI_HOME_ASSISTANT.md) for setup and verification.
 Never commit credentials, network addresses, device dumps or local backups.
+
+## Home Assistant examples
+
+See the [dashboard and battery-test reference](home-assistant/README.md).

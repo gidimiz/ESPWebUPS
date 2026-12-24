@@ -1,0 +1,62 @@
+# Reference automations. Disabled by default. Replace entity IDs before enabling.
+-
+  id: "ups_reference_weekly_test"
+  alias: "UPS reference - optional weekly battery test"
+  description: "Disabled by default. Verify load safety and map entities before enabling."
+  initial_state: false
+  mode: "single"
+  triggers:
+    -
+      trigger: "time"
+      at: "04:00:00"
+  conditions:
+    -
+      condition: "time"
+      weekday:
+        - "sat"
+    -
+      condition: "state"
+      entity_id: "binary_sensor.ups_connection"
+      state: "on"
+    -
+      condition: "state"
+      entity_id: "binary_sensor.ups_on_battery"
+      state: "off"
+    -
+      condition: "state"
+      entity_id: "binary_sensor.ups_battery_test"
+      state: "off"
+    -
+      condition: "template"
+      value_template: "{{ states('sensor.ups_status') | lower == 'online' }}"
+  actions:
+    -
+      action: "button.press"
+      target:
+        entity_id: "button.ups_start_quick_test"
+-
+  id: "ups_reference_test_events"
+  alias: "UPS reference - log battery test transitions"
+  description: "Logs observed transitions to the Home Assistant logbook."
+  initial_state: false
+  mode: "queued"
+  triggers:
+    -
+      trigger: "state"
+      entity_id: "binary_sensor.ups_battery_test"
+      from: "off"
+      to: "on"
+      id: "started"
+    -
+      trigger: "state"
+      entity_id: "binary_sensor.ups_battery_test"
+      from: "on"
+      to: "off"
+      id: "finished"
+  actions:
+    -
+      action: "logbook.log"
+      data:
+        name: "UPS battery test"
+        message: "Test {{ trigger.id }}. Battery {{ states('sensor.ups_battery_charge') }}%, voltage {{ states('sensor.ups_battery_voltage') }} V, load {{ states('sensor.ups_load') }}%."
+        entity_id: "binary_sensor.ups_battery_test"
