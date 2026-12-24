@@ -1,0 +1,4 @@
+# Replace MODEL_SENSOR with the discovered model entity ID before use.
+type: markdown
+content: >-
+  ### UPS - {{ states('MODEL_SENSOR') if has_value('MODEL_SENSOR') else 'model not reported' }}

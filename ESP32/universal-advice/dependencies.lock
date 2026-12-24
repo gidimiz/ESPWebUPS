@@ -1,0 +1,17 @@
+dependencies:
+  espressif/led_strip:
+    dependencies: []
+    source:
+      path: C:\Temp\ESPWebUPS\ESPWebUPS-Unified\ESP32\universal-advice\managed_components\espressif__led_strip
+      type: local
+    version: 3.1.1
+  idf:
+    source:
+      type: idf
+    version: 5.5.0
+direct_dependencies:
+- espressif/led_strip
+- idf
+manifest_hash: 50d65d474f4775bb7f015005911f89ebd248bc9492e596727f2f0c5f0badb800
+target: esp32s3
+version: 2.0.0

@@ -1,0 +1,16 @@
+**/.pio/
+**/managed_components/
+**/__pycache__/
+*.pyc
+*.pcap
+*.pcapng
+*.bin
+*.elf
+*.log
+**/.project-memory/
+**/.vscode/
+compile_commands.json
+# Historical reference folders contain local investigation material.
+# Published source files in these folders are explicitly tracked.
+/ESP32/legacy/
+/ESP32/protocols/
